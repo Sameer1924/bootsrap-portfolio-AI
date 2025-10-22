@@ -1,0 +1,118 @@
+ body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #343a40; 
+        }
+
+    
+        .navbar {
+            transition: background-color 0.3s ease;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #0d6efd !important; 
+        }
+
+      
+        #hero {
+            background-color: #ffffff;
+            padding: 8rem 0;
+            text-align: center;
+        }
+
+        #hero h1 {
+            font-weight: 700;
+            font-size: 3.5rem;
+            color: #212529;
+        }
+
+        #hero .lead {
+            font-size: 1.25rem;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 1.5rem auto;
+        }
+
+
+        .section-padding {
+            padding: 5rem 0;
+        }
+
+        h2.section-title {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: #343a40;
+        }
+
+       
+        #about img {
+            max-width: 300px;
+            height: auto;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+      
+        .card {
+            border: none;
+            border-radius: 15px; /* Rounded corners for cards */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+        
+        .card-img-top {
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+        }
+
+ 
+        #contact {
+            background-color: #ffffff;
+        }
+
+        #contact .form-control {
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+        }
+
+        #contact .form-control:focus {
+            box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+            border-color: #0d6efd;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: #f8f9fa;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        footer .social-links a {
+            color: #f8f9fa;
+            font-size: 1.5rem;
+            margin: 0 0.75rem;
+            transition: color 0.3s ease;
+        }
+
+        footer .social-links a:hover {
+            color: #0d6efd;
+        }
